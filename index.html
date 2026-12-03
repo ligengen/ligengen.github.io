@@ -160,6 +160,73 @@
       <div class="container2">
     <div class="item image2">
       <video width="100%" height="auto" autoplay loop muted playsinline controls>
+        <source src="https://egoweargen.github.io/static/videos/teaser_0.mp4"
+        type="video/mp4">
+      </video>
+    </div>
+
+    <div class="item text2">
+      <a href="https://egoweargen.github.io/">
+        <papertitle>EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos</papertitle>
+      </a>
+      <br>
+      <strong>Gen Li</strong>,
+      <a href="https://jianwang-mpi.github.io/"><authorname>Jian Wang</authorname></a>,
+      <a href="https://c-he.github.io/"><authorname>Chengan He</authorname></a>,
+      <a href="https://taeinkwon.com/"><authorname>Taein Kwon</authorname></a>,
+      <a href="https://fbogo.github.io/"><authorname>Federica Bogo</authorname></a>,
+      <a href="https://vlg.inf.ethz.ch/team/Prof-Dr-Siyu-Tang.html"><authorname>Siyu Tang</authorname></a>,
+      <a href="https://libicocco.github.io/"><authorname>Javier Romero</authorname></a>
+      <br>
+      arXiv 2026.
+      <br>
+
+      <div class="box">
+        <a href="https://egoweargen.github.io/">
+          <i class="fa fa-external-link"></i> Project page
+        </a>
+      </div>
+      <div class="box">
+        <a href="https://arxiv.org/abs/XXXX.XXXXX">
+          <i class="fa fa-file-pdf-o"></i> arXiv
+        </a>
+      </div>
+      <div class="box">
+        <a href="https://youtu.be/rbqD3M0AbS8">
+          <i class="fa fa-youtube-play"></i> Video
+        </a>
+      </div>
+      <button class="box" onclick="showBib(this, 'egoweargen_bib')">
+        <i class="fa fa-quote-left"></i> BibTex
+      </button>
+
+      <div id="egoweargen_bib" hidden>
+  <pre><code>@article{li2026egoweargen,
+    title   = {EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos},
+    author  = {Li, Gen and Wang, Jian and He, Chengan and Kwon, Taein and Bogo, Federica and Tang, Siyu and Romero, Javier},
+    journal = {arXiv preprint arXiv:XXXX.XXXXX},
+    year    = {2026}
+  }</code></pre>
+      </div>
+
+      <p></p>
+      <p>
+        EgoWearGen converts a single third-person video into egocentric videos
+        for six wearable cameras on the head, face, chest, and wrists, conditioned
+        on explicit target camera poses. A Cross-View Predictive Embedding (CVPE)
+        predicts dense semantic features of the target view from the exocentric
+        video and a sparse geometric prior, and guides a camera-conditioned video
+        diffusion model from global layout to local details. A learned ego-camera
+        estimator recovers the wearer's camera trajectory from the exocentric video,
+        extending the framework to in-the-wild videos without camera annotations.
+      </p>
+    </div>
+  </div>
+</div>
+
+      <div class="container2">
+    <div class="item image2">
+      <video width="100%" height="auto" autoplay loop muted playsinline controls>
         <source src="https://wuyan01.github.io/ADAPT-project/static/videos/long-rollouts/real-long-rollout.mp4"
         type="video/mp4">
       </video>
